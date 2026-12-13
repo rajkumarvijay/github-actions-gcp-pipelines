@@ -18,7 +18,7 @@ jobs:
 
     - uses: 'google-github-actions/auth@v3'
       with:
-        token_format: 'access-token'
+        token_type: string
         project_id: 'my-project-gcp-0001-513307'
         workload_identity_provider: 'iam.googleapis.com/projects/325365884884/locations/global/workloadIdentityPools/access'
     - name: 'Set up Cloud SDK'
