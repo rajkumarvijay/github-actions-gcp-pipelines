@@ -19,9 +19,9 @@ jobs:
     - uses: 'google-github-actions/auth@v3'
       with:
         token_format: 'access_token'
-        project_id: 'my-project-gcp-0001-513307'
-        workload_identity_provider: 'projects/325365884884/locations/global/workloadIdentityPools/access/providers/access-secrets'
-        service_account: github-actions@my-project-gcp-0001-513307.iam.gserviceaccount.com
+        project_id: 'my-project-gcp'
+        workload_identity_provider: 'projects/325365884884/locations/global/workloadIdentityPools'
+        service_account: github-actions@my-project-gcp
 
     - name: 'Set up Cloud SDK'
       uses: 'google-github-actions/setup-gcloud@v1'
@@ -30,6 +30,6 @@ jobs:
       run: |
         gcloud secrets versions access latest \
             --secret="my-secret" \
-            --project="my-project-gcp-0001-513307"
+            --project="my-project-gcp"
       
       
